@@ -1,0 +1,123 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin Padel",
+      "email": "admin@padel.com",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "name": "Juan Jugador",
+      "email": "jugador@padel.com",
+      "password": "jugador123",
+      "role": "player"
+    },
+    {
+      "id": "3",
+      "name": "María González",
+      "email": "maria@padel.com",
+      "password": "maria123",
+      "role": "player"
+    }
+  ],
+  "tournaments": [
+    {
+      "id": "1",
+      "name": "Torneo Apertura 2025",
+      "category": "4ta",
+      "date": "2025-06-20",
+      "prize": "Trofeo + bolsos deportivos",
+      "status": "active",
+      "maxPairs": 8
+    },
+    {
+      "id": "2",
+      "name": "Copa Verano",
+      "category": "6ta",
+      "date": "2025-07-05",
+      "prize": "Trofeo",
+      "status": "draft",
+      "maxPairs": 16
+    },
+    {
+      "id": "3",
+      "name": "Torneo Clausura 2024",
+      "category": "5ta",
+      "date": "2024-12-10",
+      "prize": "Medallas + cena",
+      "status": "finished",
+      "maxPairs": 8
+    }
+  ],
+  "players": [
+    {
+      "id": "1",
+      "player1": "Carlos Pérez",
+      "player2": "Luis Gómez",
+      "category": "4ta",
+      "points": 120,
+      "tournamentId": "1"
+    },
+    {
+      "id": "2",
+      "player1": "Martín López",
+      "player2": "Diego Ruiz",
+      "category": "4ta",
+      "points": 95,
+      "tournamentId": "1"
+    },
+    {
+      "id": "3",
+      "player1": "Sebastián Torres",
+      "player2": "Andrés Silva",
+      "category": "4ta",
+      "points": 80,
+      "tournamentId": "1"
+    },
+    {
+      "id": "4",
+      "player1": "Federico Ramos",
+      "player2": "Nicolás Castro",
+      "category": "4ta",
+      "points": 110,
+      "tournamentId": "1"
+    }
+  ],
+  "matches": [
+    {
+      "id": "1",
+      "tournamentId": "1",
+      "phase": "cuartos",
+      "pair1Id": "1",
+      "pair2Id": "2",
+      "score1": "6-4, 7-5",
+      "score2": "4-6, 5-7",
+      "winnerId": "1",
+      "summary": ""
+    },
+    {
+      "id": "2",
+      "tournamentId": "1",
+      "phase": "cuartos",
+      "pair1Id": "3",
+      "pair2Id": "4",
+      "score1": "3-6, 4-6",
+      "score2": "6-3, 6-4",
+      "winnerId": "4",
+      "summary": ""
+    },
+    {
+      "id": "3",
+      "tournamentId": "1",
+      "phase": "final",
+      "pair1Id": "1",
+      "pair2Id": "4",
+      "score1": "",
+      "score2": "",
+      "winnerId": "",
+      "summary": ""
+    }
+  ]
+}
